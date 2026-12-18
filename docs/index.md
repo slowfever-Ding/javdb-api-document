@@ -18,16 +18,16 @@ hero:
 
 features:
   - title: 视频列表
-    details: 支持分页查询，按发行日期倒序返回影片数据。
+    details: 支持分页查询与按发行日期正序/倒序返回影片数据。
 
   - title: 视频搜索
-    details: 支持番号、标题、标签搜索。
+    details: 支持番号、标题、标签模糊搜索，以及多标签精确筛选。
 
   - title: 标签统计
-    details: 获取全部标签及影片数量。
+    details: 获取全部标签及影片数量，按数量降序排列。
 
   - title: 随机推荐
-    details: 随机返回影片及相关推荐。
+    details: 随机返回影片及同标签相关推荐。
 
   - title: JSON API
     details: 统一响应格式，前后端都可直接使用。
